@@ -85,7 +85,7 @@ MockBukkit tests exercise the Folia chunk-scheduling path. Folia has no 26.3 rel
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
 | `src/test`            | `core` and `storage` with JUnit and AssertJ, including a real SQLite file                                                                                           | `./gradlew test`            |
 | `src/integrationTest` | The `bukkit` adapter on MockBukkit, with a fake BlueMapAPI registered so tests inspect real marker sets                                                             | `./gradlew integrationTest` |
-| `src/serverTest`      | The built jar on Paper 26.3 build 174 with BlueMap 5.29 in Docker, exercised over RCON with each store; the store itself against real PostgreSQL, MySQL and MariaDB | `./gradlew serverTest`      |
+| `src/serverTest`      | The built jar on Paper 26.3 build 273 with BlueMap 5.29 in Docker, exercised over RCON with each store; the store itself against real PostgreSQL, MySQL and MariaDB | `./gradlew serverTest`      |
 | `src/jmh`             | Core hot-path benchmarks                                                                                                                                            | `./gradlew jmh`             |
 
 Unit and integration tests together require 100% line and branch coverage across the plugin, with no excluded classes. `./gradlew check` enforces this.

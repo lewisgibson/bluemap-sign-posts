@@ -27,7 +27,7 @@ The current jar is `build/libs/BlueMapSignPosts-1.0.0+mc26.3.jar`. Before using 
 
 Unit and integration tests together must cover every line and branch. `./gradlew check` enforces 100% coverage with no excluded classes. Reports are in `build/reports/jacoco/`. Put server-only behaviour behind a seam the tests can drive, then use real-server tests to verify the built jar as well.
 
-The full behaviour suite uses Paper 26.3 build 174 and BlueMap 5.29. Every build also boots the jar with BlueMap on Paper and Purpur 26.3 and waits for the markers to be published. MockBukkit drives the Folia chunk-region scheduling path.
+The full behaviour suite uses Paper 26.3 build 273 and BlueMap 5.29. Every build also boots the jar with BlueMap on Paper and Purpur 26.3 and waits for the markers to be published. MockBukkit drives the Folia chunk-region scheduling path.
 
 The store is tested against SQLite, PostgreSQL 16, MySQL 8.4 and MariaDB 11.8, with and without TLS. Real-server tests cover dimensions, runtime world loading, BlueMap reloads, explosions and pistons. BlueMap's saved marker state has also been checked in file, SQLite, PostgreSQL with TLS, and MariaDB storage.
 

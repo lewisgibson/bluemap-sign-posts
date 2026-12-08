@@ -84,6 +84,8 @@ final class PaperServer implements AutoCloseable {
                                 "-e",
                                 "VERSION=26.3",
                                 "-e",
+                                "PAPER_BUILD=273",
+                                "-e",
                                 "ONLINE_MODE=FALSE",
                                 "-e",
                                 "MEMORY=2G",
