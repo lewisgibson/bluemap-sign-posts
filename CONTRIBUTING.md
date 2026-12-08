@@ -65,4 +65,4 @@ The store is tested against SQLite, PostgreSQL 16, MySQL 8.4 and MariaDB 11.8, w
 
 The owner manages releases separately. Release version bumps are made directly on `main`, without a release pull request. Pushing a version with no existing GitHub release runs the gate and publishes automatically. See [docs/releasing.md](docs/releasing.md) for the version, changelog and store setup.
 
-By contributing, you agree to license your contributions under the project's [GPL-3.0 license](LICENSE).
+By contributing, you agree to license your contributions under the project's [GPL-3.0-only license](LICENSE).

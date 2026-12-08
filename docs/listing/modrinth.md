@@ -15,7 +15,7 @@ The description's images use raw repository URLs, which load once the repository
 | Categories   | Utility, Social; Transportation as an additional hidden category |
 | Loaders      | Paper, Purpur, Folia, set per version by the release workflow    |
 | Environment  | Server-side only                                                 |
-| License      | GPL-3.0                                                          |
+| License      | GPL-3.0-only                                                     |
 | Source code  | https://github.com/lewisgibson/bluemap-sign-posts                |
 | Issues       | https://github.com/lewisgibson/bluemap-sign-posts/issues         |
 | Wiki         | https://github.com/lewisgibson/bluemap-sign-posts/tree/main/docs |
