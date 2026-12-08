@@ -72,4 +72,4 @@ It also supports renamed banners, permission-based limits, per-player admin over
 
 ## Is it free?
 
-Yes. It is open source under the [GPL-3.0](../LICENSE).
+Yes. It is open source under the [GPL-3.0-only](../LICENSE).
