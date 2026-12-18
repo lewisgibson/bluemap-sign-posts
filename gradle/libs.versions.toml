@@ -9,7 +9,7 @@ paperApi = "26.3.build.273-stable"
 # so a jar built against it matches the server's BlueMap.
 bluemapApi = "2.8.2"
 junit = "6.1.3"
-mockbukkit = "4.134.0"
+mockbukkit = "4.134.1"
 assertj = "3.27.7"
 jacoco = "0.8.15"
 # 1.37.0 is newer but Spotless 8.10.4 (the newest, checked 2026-10-11) cannot drive it: every file fails with an
